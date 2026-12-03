@@ -11,6 +11,7 @@ payload:
   - '+.landcloud.cfd'
   - '+.amazon.com'
   - '+.aws.sb'
+  - '+.lazycat.wiki'
 
   # DNS泄露与网络检测
   - '+.123169.xyz'
