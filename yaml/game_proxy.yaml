@@ -91,8 +91,7 @@ payload:
   - 'api-logncrash.nhncloudservice.com'
   - '+.nhnent.com'
   - 'image.da.nhnent.com'
-  # 安卓包
-  - '+.com.nhnent.pokerclassic'
+  
   # Kakao
   - '+.kakaogames.com'
   - '+.kakao.com'

@@ -228,3 +228,5 @@ PROCESS-NAME,v8_context_snapshot.bin
 PROCESS-NAME,BZCefPopupApp.exe
 PROCESS-NAME,HPHelper.exe
 PROCESS-NAME,HPHelper_35.exe
+# 安卓包
+PROCESS-NAME,com.nhnent.pokerclassic
