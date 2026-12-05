@@ -12,6 +12,7 @@ payload:
   - '+.amazon.com'
   - '+.aws.sb'
   - '+.lazycat.wiki'
+  - '+.runtoken.ai'
 
   # DNS泄露与网络检测
   - '+.123169.xyz'
@@ -90,6 +91,8 @@ payload:
   - 'api-logncrash.nhncloudservice.com'
   - '+.nhnent.com'
   - 'image.da.nhnent.com'
+  # 安卓包
+  - '+.com.nhnent.pokerclassic'
   # Kakao
   - '+.kakaogames.com'
   - '+.kakao.com'
