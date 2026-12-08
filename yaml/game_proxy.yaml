@@ -13,6 +13,7 @@ payload:
   - '+.aws.sb'
   - '+.lazycat.wiki'
   - '+.runtoken.ai'
+  - '+.nexkr.sh'
 
   # DNS泄露与网络检测
   - '+.123169.xyz'
